@@ -1,0 +1,26 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "Prabandh",
+  "description": "Logi_Agent",
+  "image": "https://www.vecteezy.com/vector-art/37131016-agent-icon-spy-icon-isolated-on-white-backrground",
+  "endpoints": [
+    {
+      "name": "A2A",
+      "endpoint": "https://prabandh.example.com/.well-known/agent-card.json",
+      "version": "0.3.0"
+    },
+    {
+      "name": "agentWallet",
+      "endpoint": "eip155:84532:0x72AA704E8203Ccf758417233046746C71B931d6b"
+    }
+  ],
+  "registrations": [],
+  "supportedTrust": [
+    "reputation",
+    "crypto-economic",
+    "tee-attestation"
+  ],
+  "active": true,
+  "skills": [],
+  "domains": []
+}
